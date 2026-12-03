@@ -4,6 +4,21 @@
 // Rappel : parler des cartes, créatures et légendes, jamais d'un peuple ou d'une religion.
 window.DEVLOG = [
   {
+    version: "0.1.120",
+    date: "2026-12-03",
+    titre: "Des effets qui racontent ce que fait la carte",
+    points: [
+      "Les dix Divines ont une entrée spectaculaire refaite : la vague de Poséidon, la foudre de Zeus, Hel qui sort de terre, la pluie de feu et l'épée de Surtr, le ciel étoilé de Nout, l'ankh d'Osiris, le reflet du Miroir magique, la plume enflammée du Phénix, l'éclipse d'Amaterasu et les mille visages de Nurarihyon.",
+      "Athéna, Cerbère, Méduse et Odin ont aussi leur révélation : le spectre de la chouette, les portes des enfers, la marée de serpents, Odin sur Sleipnir qui plante Gungnir dans sa carte.",
+      "En dessous des Divines, plus de grande entrée à la pose : chaque carte montre plutôt ce qu'elle fait, au moment où elle le fait. Les griffes déchirent la carte détruite, les lames l'entaillent, le marteau de Thor l'écrase, le faucon d'Horus pique dessus, l'éclat de miroir de la Reine des neiges la gèle.",
+      "Ce qui était invisible se voit : la main d'ombre d'Autolycos qui chipe ton Destin, le Destin que Mimir, la Norne, Ra ou Athéna rapportent à chaque tour, la bulle de Baldr ou le bronze de l'Automate quand une destruction les épargne, le bouclier de Talos quand un vol de Destin échoue.",
+      "Les révélations ne se chevauchent plus : la carte suivante attend la fin des effets et des sons de la précédente.",
+      "La campagne est refaite : de vrais objets de victoire, des bulles réécrites, et des missions guidées où le guide ne te laisse poser que les cartes qu'il demande.",
+      "Odin doit maintenant sacrifier une carte alliée pour piocher ses 3 cartes (son texte disait déjà que c'était obligatoire).",
+      "Les portraits des avatars ont été recadrés à la main."
+    ]
+  },
+  {
     version: "0.1.119",
     date: "2026-11-22",
     titre: "Chaque carte a sa voix, son histoire et son effet",
