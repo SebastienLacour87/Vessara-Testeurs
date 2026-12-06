@@ -4,6 +4,20 @@
 // Rappel : parler des cartes, créatures et légendes, jamais d'un peuple ou d'une religion.
 window.DEVLOG = [
   {
+    version: "0.1.122",
+    date: "2026-12-06",
+    titre: "Un nouveau moteur de son, une cinématique plus belle",
+    points: [
+      "Tout le son du jeu passe maintenant par Wwise, un moteur audio professionnel : interface, sons de cartes, effets et musiques. Le mixage est plus propre et plus homogène.",
+      "La musique s'efface en douceur quand une carte Divine arrive, puis revient : plus de coupure sèche.",
+      "Fenrir, le Grand Méchant Loup, la Chimère et Sekhmet ont enfin un vrai bruit de découpe quand ils déchirent une carte.",
+      "Les halos de rareté ont été refaits : ils s'éteignent doucement autour de la carte, sans bord visible, en jeu comme dans la Collection.",
+      "La Pleureuse du Nil fait enfin ce que dit son texte : elle pioche une carte et te rend 1 Destin au tour suivant dès qu'elle est posée (avant, l'effet attendait sa destruction).",
+      "La cinématique d'ouverture est refaite : les cinq cours (l'Olympe, Asgard, la Douat, le Royaume des contes, Takama-ga-hara) montrent maintenant les vraies cartes du jeu, et elle se termine sur le titre de Vessara.",
+      "Au lancement : le logo de Unity, puis « Powered by Wwise ». Les crédits mentionnent Wwise."
+    ]
+  },
+  {
     version: "0.1.120",
     date: "2026-12-03",
     titre: "Des effets qui racontent ce que fait la carte",
