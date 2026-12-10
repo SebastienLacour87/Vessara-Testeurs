@@ -4,6 +4,25 @@
 // Rappel : parler des cartes, créatures et légendes, jamais d'un peuple ou d'une religion.
 window.DEVLOG = [
   {
+    version: "0.1.125",
+    date: "2026-12-10",
+    titre: "Saison 1 : le Serpent à plumes, la Boutique et la piste de gloire",
+    points: [
+      "La saison 1 commence : un nouveau panthéon, le Serpent à plumes, avec ses 30 cartes, son arène au sommet d'une pyramide dans la jungle, sa musique et sa police de titre. Dix de ses cartes sortent cette saison.",
+      "Nouvelle mécanique, l'Éveil : une carte à « Éveil N » se réveille au tour N et déclenche son effet ; un petit soleil de jade en haut de la carte te le rappelle. Certaines cartes éveillent leurs alliées, Xiuhtecuhtli rejoue les Éveils.",
+      "Nouvel objet de victoire : la Pierre du Soleil.",
+      "Deux nouvelles Divines avec leur entrée : Quetzalcoatl, le serpent de plumes qui s'enroule autour de sa carte, et Mictlantecuhtli, qui fait remonter sa carte du puits du Mictlan.",
+      "La Boutique ouvre : cartes du jour (en Poussière), boosters par panthéon (en Essence), conversion de Poussière en Essence, cosmétiques du jour (variantes, dos de carte, avatars, titres, en Éclats Divins). Chaque achat demande une validation.",
+      "Tout en haut de la Boutique, les cartes de saison : quelques cartes du Serpent à plumes chaque semaine, qui changent chaque lundi à minuit (semaine 1 : Guerrier Aigle, Guerrier Jaguar, Colibri de jade).",
+      "La piste de gloire : gagne des parties pour monter de Mortel à Souverain des Mythes ; chaque palier donne une récompense (monnaie, titre, dos de carte, avatar). Le dernier palier offre le dos « Couronne de Plumes ».",
+      "Nouvelle fin de partie : VICTOIRE ou DÉFAITE en grandes lettres, puis l'écran des récompenses (gloire et monnaies gagnées).",
+      "Création de deck : nom, titre, dos de carte et avatar pour chaque deck, depuis Mes decks.",
+      "Collection : en Collection limitée, une carte que tu n'as pas mais que tu as déjà vue est grisée ; une carte jamais vue reste une silhouette noire. La première fois que l'adversaire joue une carte inconnue, elle s'affiche en grand.",
+      "En partie : les cartes se résolvent dans l'ordre où tu les as posées ; tu peux reprendre la dernière carte posée en la glissant vers ta main, et annuler ta fin de tour tant que l'adversaire n'a pas fini.",
+      "Nouvel onglet « Code testeur » dans les Options : entre le code reçu avec ce build pour recevoir de quoi essayer la Boutique."
+    ]
+  },
+  {
     version: "0.1.122",
     date: "2026-12-06",
     titre: "Un nouveau moteur de son, une cinématique plus belle",
