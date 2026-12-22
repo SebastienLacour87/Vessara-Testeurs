@@ -26,7 +26,7 @@
     var email = form.email.value.trim();
     if (!form.name.value.trim()) { say('Indique ton pseudo ou ton prénom.', 'err'); return; }
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { say('Cette adresse mail n\'a pas l\'air valide.', 'err'); return; }
-    if (!form.systeme.value) { say('Choisis ton ordinateur.', 'err'); return; }
+    if (!form.systeme.value) { say('Choisis ta version.', 'err'); return; }
     if (!document.getElementById('consent').checked) { say('Coche la case de consentement pour continuer.', 'err'); return; }
     if (form.access_key.value.indexOf('REMPLACER') === 0) { say('Le site n\'est pas encore configuré (clé manquante).', 'err'); return; }
 
