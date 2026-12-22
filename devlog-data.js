@@ -4,6 +4,20 @@
 // Rappel : parler des cartes, créatures et légendes, jamais d'un peuple ou d'une religion.
 window.DEVLOG = [
   {
+    version: "0.1.136",
+    date: "2026-12-23",
+    titre: "Le jeu se tient debout sur téléphone",
+    points: [
+      "Le format portrait : sur Android, le jeu se joue maintenant debout, à une main. Le plateau, la main et tous les écrans ont été redessinés pour ça.",
+      "Sur Windows, le jeu reste en paysage, et tu peux passer en portrait dans les Options, avec « Format de l'écran ».",
+      "La fiche d'une carte ou d'un objet s'affiche toujours au même endroit pendant la partie.",
+      "Les quêtes : une pastille sur chaque onglet montre où une récompense attend.",
+      "Le niveau 50 du pass a son illustration : Quetzalcoatl, variante du Cinquième Soleil.",
+      "Les bulles de la première mission parlent maintenant aussi aux joueurs sur téléphone.",
+      "Corrigé : la flèche des menus de la Collection, qui s'affichait en carré sur Android."
+    ]
+  },
+  {
     version: "0.1.131",
     date: "2026-12-22",
     titre: "Des cartes qui s'éveillent, des quêtes et un objet à la une",
