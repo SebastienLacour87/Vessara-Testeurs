@@ -4,6 +4,23 @@
 // Rappel : parler des cartes, créatures et légendes, jamais d'un peuple ou d'une religion.
 window.DEVLOG = [
   {
+    version: "0.1.131",
+    date: "2026-12-22",
+    titre: "Des cartes qui s'éveillent, des quêtes et un objet à la une",
+    points: [
+      "La maîtrise : une carte que tu joues gagne de l'Élixir, qui sert à la faire monter de rang. Son cadre et son nom se transforment, et au rang V elle s'éveille avec un fond et des particules tirés au sort. C'est purement cosmétique.",
+      "L'objet à la une : chaque semaine, un objet de victoire sort dans une partie libre sur deux. L'accueil l'annonce, à toi d'adapter ton deck.",
+      "Les quêtes : du jour, de la semaine et de la saison. Celles du jour que tu n'as pas finies sont reportées.",
+      "Le pass de saison est refait : un niveau gratuit sur deux, puis des niveaux bonus sans fin. Un niveau demande maintenant 500 XP au lieu de 150 : ton niveau baisse, mais les récompenses déjà prises restent à toi.",
+      "Le niveau de collection : chaque rang acheté le fait monter et donne des récompenses, avec un coffre tous les dix niveaux.",
+      "À collectionner : des bordures de cartes, une soixantaine de nouveaux titres et un avatar pour chaque carte.",
+      "Les boosters s'achètent maintenant en Poussière, et les avatars coûtent moins cher.",
+      "L'accueil, Mes decks et l'écran de chaque carte sont refaits. Le dos et l'avatar se choisissent pour chaque deck.",
+      "En partie, un clic sur un avatar montre la Force, la main, le deck restant et les cartes détruites.",
+      "Le jeu existe aussi en anglais (dans les Options), et les textes sont plus gros sur téléphone."
+    ]
+  },
+  {
     version: "0.1.125",
     date: "2026-12-10",
     titre: "Saison 1 : le Serpent à plumes, la Boutique et la piste de gloire",
