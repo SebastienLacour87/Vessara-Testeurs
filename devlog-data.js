@@ -4,6 +4,19 @@
 // Rappel : parler des cartes, créatures et légendes, jamais d'un peuple ou d'une religion.
 window.DEVLOG = [
   {
+    version: "0.1.138",
+    date: "2026-12-23",
+    titre: "Une intro animée et des corrections sur téléphone",
+    points: [
+      "La cinématique d'ouverture est maintenant animée, en paysage comme en portrait.",
+      "Corrigé sur téléphone : la liste du niveau de collection ne saute plus quand tu prends plusieurs récompenses à la suite.",
+      "Corrigé sur téléphone : l'accueil et les menus vont jusqu'en haut de l'écran, et les nuages de Zeus remplissent le format portrait.",
+      "Poséidon : la carte visée se brise quand le trident la touche, plus avant.",
+      "L'Élixir se gagne seulement avec les cartes de ton deck, plus avec celles créées pendant la partie.",
+      "Une carte créée en partie, comme la Relique Mineure, n'ouvre plus l'écran de découverte."
+    ]
+  },
+  {
     version: "0.1.136",
     date: "2026-12-23",
     titre: "Le jeu se tient debout sur téléphone",
