@@ -4,16 +4,22 @@
 // Rappel : parler des cartes, créatures et légendes, jamais d'un peuple ou d'une religion.
 window.DEVLOG = [
   {
-    version: "0.1.138",
-    date: "2026-12-23",
-    titre: "Une intro animée et des corrections sur téléphone",
+    version: "0.1.143",
+    date: "2026-12-24",
+    titre: "Une messagerie, des guides et une intro animée",
     points: [
-      "La cinématique d'ouverture est maintenant animée, en paysage comme en portrait.",
+      "L'écran Informations, avec le bouton « i » de l'accueil : une messagerie pour recevoir des messages et des cadeaux, les actualités du jeu et les liens de la communauté.",
+      "Un guide présente chaque menu à sa première ouverture : la Collection, la Boutique, le pass, la piste de gloire et les autres.",
+      "Boutique, onglet Offres : douze lots en aperçu, dont certains changent chaque semaine. Rien ne s'achète encore en euros.",
+      "Les Options s'ouvrent avec l'engrenage de l'accueil, et les crédits y ont leur onglet.",
+      "Windows et Android portent maintenant le même numéro de version.",
+      "La cinématique d'ouverture est maintenant animée. En portrait, le miroir brisé et la remise de la couronne ont leur propre image, en hauteur.",
       "Corrigé sur téléphone : la liste du niveau de collection ne saute plus quand tu prends plusieurs récompenses à la suite.",
-      "Corrigé sur téléphone : l'accueil et les menus vont jusqu'en haut de l'écran, et les nuages de Zeus remplissent le format portrait.",
+      "Corrigé sur téléphone : l'accueil et les menus vont jusqu'en haut de l'écran, et les nuages de Zeus entourent l'écran en laissant le plateau visible.",
       "Poséidon : la carte visée se brise quand le trident la touche, plus avant.",
       "L'Élixir se gagne seulement avec les cartes de ton deck, plus avec celles créées pendant la partie.",
-      "Une carte créée en partie, comme la Relique Mineure, n'ouvre plus l'écran de découverte."
+      "Une carte créée en partie, comme la Relique Mineure, n'ouvre plus l'écran de découverte.",
+      "Le compteur d'images par seconde a disparu sur téléphone."
     ]
   },
   {

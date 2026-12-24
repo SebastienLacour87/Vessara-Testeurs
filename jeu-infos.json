@@ -1,0 +1,26 @@
+{
+  "messages": [
+    {
+      "id": "2026-12-24-testeurs-alpha",
+      "date": "2026-12-24",
+      "titre": "Testeurs Alpha, faites-vous connaître !",
+      "texte": "Un lot de cosmétiques unique, réservé aux testeurs Alpha, t'attendra à l'ouverture en ligne. Je ne peux pas voir qui a joué : passe sur le Discord (onglet Communauté) et dis-moi que tu as joué, avec une capture de ton écran Profil si possible. Merci d'être là depuis le début !",
+      "titre_en": "Alpha testers, let me know who you are!",
+      "texte_en": "A unique cosmetic bundle, reserved for Alpha testers, will be waiting for you when the game goes online. I cannot see who has played: drop by the Discord (Community tab) and tell me you have played, with a screenshot of your Profile screen if you can. Thank you for being here from the start!"
+    },
+    {
+      "id": "2026-12-23-bienvenue",
+      "date": "2026-12-23",
+      "titre": "Bienvenue dans la messagerie",
+      "texte": "C'est ici que tu recevras les messages de l'équipe de Vessara, et parfois un cadeau à récupérer. Merci de tester le jeu !",
+      "titre_en": "Welcome to your mailbox",
+      "texte_en": "This is where you will find messages from the Vessara team, and sometimes a gift to claim. Thank you for testing the game!"
+    }
+  ],
+  "liens": [
+    { "nom": "Site de Vessara", "url": "https://sebastienlacour87.github.io/Vessara-Testeurs/" },
+    { "nom": "Discord", "url": "https://discord.gg/uu62qYMyzF" },
+    { "nom": "Facebook", "url": "https://www.facebook.com/vessara.jeu" },
+    { "nom": "Instagram", "url": "https://www.instagram.com/vessara.jeu" }
+  ]
+}
